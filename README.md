@@ -20,20 +20,20 @@
 ```typescript
 const jyoti = {
   pronouns: "she/her",
-  currentRole: "Software Development Engineer @ Adapts AI",
+  currentRole: "Software Development Engineer @ Adapts.ai",
   location: "Bangalore, India 🇮🇳",
   education: "B.Tech in Information Technology (GPA: 9.11/10)",
 
   workingOn: [
-    "Building enterprise platforms for semiconductor, healthcare & infrastructure",
-    "AI-powered automation systems with Google Gemini",
-    "Full-stack web applications with modern tech stacks"
+    "End-to-end application migration & scalable system design @ Adapts.ai",
+    "Amadeus - turning verified coding-agent runs into reviewed skills",
+    "Loop - a Slack-native AI agent with long-term memory"
   ],
 
   interests: [
-    "Artificial Intelligence & Machine Learning",
+    "Artificial Intelligence & AI Agents",
     "Full-Stack Development",
-    "Cloud Architecture & DevOps",
+    "Cloud Architecture (AWS/Azure)",
     "UI/UX Design & Optimization"
   ],
 
@@ -45,62 +45,64 @@ const jyoti = {
 
 ## 💼 Professional Experience
 
+### 🏢 **Adapts.ai** | Software Development Engineer
+*Apr 2026 - Present | Remote*
+
+- 🔹 **Driving end-to-end application migration**, owning decisions across UI, services, and cloud infrastructure
+- 🔹 Built **AI-powered product features** — a prompt service layer, a Risk Analysis dashboard, and enterprise data visualization dashboards
+- 🔹 Integrating AWS services including S3, Lambda, DynamoDB, EC2, and CodePipeline
+- 🔹 Translating complex product requirements into technical architecture, evaluating tradeoffs and defining component contracts
+
+**Tech Stack:** TypeScript, React, Node.js, AWS, Azure Functions, Claude API
+
 ### 🏢 **Rayvector Technologies** | Software Engineer
-*Jan 2025 - Present | Bangalore, India*
+*Jan 2025 - Apr 2026 | Bangalore, India*
 
-- 🔹 **Leading frontend development** for 3 scalable enterprise platforms (semiconductor, infrastructure, healthcare)
-- 🔹 Built **semiconductor telemetry UI** with live video streaming - achieved **80% improvement** in data fetching efficiency
-- 🔹 Engineered **geospatial visualization CMS** using Google Street View API, AWS S3, Azure, Firestore
-- 🔹 Developed **healthcare analytics dashboard** with VR support and interactive data visualization
+- 🔹 **Architected a geospatial web platform** managing **19,000+ hectares** of industrial land across **10+ countries**
+- 🔹 Built **semiconductor telemetry UI** with live video streaming — achieved **80% improvement** in data fetching efficiency
+- 🔹 Implemented map-driven interfaces using React, TypeScript, and Google Maps API
+- 🔹 Optimized UI performance across data-intensive screens via code splitting and memoization
 
-**Tech Stack:** ReactJS, TypeScript, TanStack Query, Tailwind CSS, Apache ECharts, AWS, Azure, Firestore
+**Tech Stack:** ReactJS, TypeScript, Google Maps API, TanStack Query, AWS, Azure
 
 ### 💻 **Match Colab Pte Ltd** | Frontend Engineer
 *June 2024 - Jan 2025 | Remote, India*
 
-- 🔹 **Improved user satisfaction by 25%** through UI/UX optimization and performance tuning
+- 🔹 **Shipped 15+ user-facing features**, improving user engagement by **25%** and cutting page load time by **40%**
 - 🔹 Delivered cross-functional features with seamless API integration
-- 🔹 Managed agile sprints via Trello, ensuring timely releases across remote teams
+- 🔹 Maintained **95% on-time sprint delivery** across remote teams
 
-**Tech Stack:** ReactJS, Modern Design Patterns, REST APIs, Agile Methodologies
+**Tech Stack:** ReactJS, REST APIs, Agile Methodologies
 
 ---
 
 ## 🛠️ Tech Stack & Skills
 
-### Languages
+### Languages & Frontend
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-433E38?style=for-the-badge&logo=react&logoColor=white)
 
-### Backend & Databases
+### Backend & Cloud
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### AI & Cloud
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 
-### Tools & DevOps
+### AI & Agents
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6366F1?style=for-the-badge&logo=openai&logoColor=white)
+
+### Tools & CS Fundamentals
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
 ---
 
@@ -110,57 +112,36 @@ const jyoti = {
 <tr>
 <td width="50%">
 
-### 🤖 [ProcureAI - AI-Powered RFP Platform](https://github.com/your-username/procureai)
+### 🧩 [Amadeus](https://github.com/Allmight-456/Amadeus_Skill)
 
-Full-stack procurement automation with **AI-driven RFP generation**, automated proposal parsing (**95% accuracy**), and intelligent vendor comparison.
-
-**🔥 Highlights:**
-- 70% reduction in RFP processing time
-- Google Gemini 2.0 integration
-- Multi-criteria decision analysis
-- Email automation workflows
-
-**Tech:** React, TypeScript, Node.js, Prisma, Gemini AI
-
-[![Watch Demo](https://img.shields.io/badge/📺_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.loom.com/share/47a9ed449e3043448e89b191211c37f2)
-
-</td>
-<td width="50%">
-
-### 🎨 [FlowForge - Visual Pipeline Builder](https://github.com/your-username/flowforge)
-
-Modern drag-and-drop workflow builder with **dynamic variable detection** and **DAG validation** using Kahn's algorithm.
+A local-first companion that turns verified, human-consented coding-agent runs into reviewed skill/script candidates — so agents stop re-discovering the same solutions from scratch.
 
 **🔥 Highlights:**
-- 9+ node types (LLM, API, Database)
-- Real-time pipeline validation
-- Dynamic variable handles
-- FastAPI backend
+- Nothing auto-activates — every candidate is human-reviewed
+- Local SQLite/FTS5 state, no external service required
+- Ships as an npm package: `@amadeus/cli`
+- Built for the Codex hackathon
 
-**Tech:** React, ReactFlow, Zustand, FastAPI, Python
+**Tech:** Node.js, TypeScript, SQLite, Codex CLI
 
-[![GitHub](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username/flowforge)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🛒 [Udgam Product - E-Commerce Platform](https://github.com/your-username/udgam)
-
-Full-stack e-commerce application with product management, filtering, and secure authentication.
-
-**Tech:** React, Node.js, MongoDB, REST API
+[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Allmight-456/Amadeus_Skill)
 
 </td>
 <td width="50%">
 
-### 💼 [Portfolio Website](https://jyoti-saini.com)
+### 💬 [Loop](https://github.com/Allmight-456/Rasputin_Loop)
 
-Responsive personal portfolio with smooth animations, dynamic Notion content integration, and modern minimal design.
+A Slack-native AI agent built on Strands Agents, running on MiniMax M3 — remembers context, reads attached files, and runs as multiple distinct Slack bots from one process.
 
-**Tech:** React, Node.js, Framer Motion, Notion API
+**🔥 Highlights:**
+- Episodic long-term memory with hybrid FTS5 + semantic RAG
+- Jira auto-triage straight from a Slack message
+- Multi-app support — Loop + Rasputin_Loop from one process
+- Built for the Slack Agent Builder Challenge
+
+**Tech:** Python, Strands Agents, Slack Bolt, SQLite/libSQL
+
+[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Allmight-456/Rasputin_Loop)
 
 </td>
 </tr>
@@ -221,11 +202,11 @@ Responsive personal portfolio with smooth animations, dynamic Notion content int
 ## 💡 What I'm Currently Working On
 
 ```diff
-+ 🔭 Building AI-powered enterprise platforms at Rayvector Technologies
-+ 🌱 Exploring advanced AI/ML integration with modern web applications
-+ 👯 Open to collaborating on innovative full-stack and AI projects
++ 🔭 Driving application migration and system design at Adapts.ai
++ 🌱 Building Amadeus — turning verified agent runs into reviewed skills
++ 🤖 Building Loop — a Slack-native AI agent with long-term memory
 + 🎯 Focusing on cloud-native architectures and scalable systems
-+ 💬 Ask me about React, TypeScript, Node.js, AI integration, or career advice!
++ 💬 Ask me about React, TypeScript, Node.js, AI agents, or career advice!
 ```
 
 ---
