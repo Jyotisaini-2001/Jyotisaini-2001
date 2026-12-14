@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:6366F1&height=220&section=header&text=Jyoti%20Saini&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20GenAI%20%26%20AI%20Systems&descAlignY=60&descSize=18" width="100%" alt="Jyoti Saini — Software Engineer, GenAI &amp; AI Systems" />
+<h1>Jyoti Saini</h1>
+<p><strong>Software Engineer · GenAI &amp; AI Systems</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=800&lines=Building+intelligent+software+systems;AI+Agents+%7C+Memory+%7C+Retrieval+%7C+Evaluation;Backend+Engineering+%26+Cloud+Infrastructure;Always+building.+Always+learning." alt="Typing animation" />
 
@@ -44,7 +45,9 @@ I enjoy breaking down complex problems and building software that feels straight
 
 `April 2026 – Present` · `Remote`
 
-I build AI-powered software that helps engineering teams understand complex codebases, generate technical documentation, and find the information they need.
+- Build backend services that ingest and synchronize code repositories so technical documentation can be generated and kept up to date.
+- Develop search and streaming chat features that help engineers ask questions about unfamiliar codebases and find relevant information.
+- Add progress tracking and failure recovery to make long-running repository analysis and documentation jobs easier to monitor and troubleshoot.
 
 ---
 
@@ -52,7 +55,9 @@ I build AI-powered software that helps engineering teams understand complex code
 
 `January 2025 – April 2026` · `Bangalore, India`
 
-I built enterprise web applications for geospatial visualization and semiconductor monitoring. My work covered interactive maps, dashboards, real-time data, and live video.
+- Built interactive maps and dashboards that let users filter and explore geospatial data.
+- Developed real-time telemetry and live video interfaces for semiconductor monitoring, improving data loading and stream reconnection.
+- Integrated database workflows with cloud storage and contributed to a cloud migration.
 
 ---
 
@@ -215,6 +220,8 @@ flowchart LR
 
 ### Contribution Activity
 
+[View my GitHub profile overview](https://github.com/Jyotisaini-2001?tab=overview) · [Browse my public repositories](https://github.com/Jyotisaini-2001?tab=repositories)
+
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jyotisaini-2001&bg_color=0D1117&color=818CF8&line=6366F1&point=A5B4FC&area=true&area_color=4338CA&hide_border=true&custom_title=Engineering%20Activity" alt="Contribution activity graph"/>
@@ -238,12 +245,10 @@ Repository traffic analytics will appear here after the first successful automat
 <!-- REPOSITORY_TRAFFIC_END -->
 
 <details>
-<summary><b>Explore my GitHub activity</b></summary>
+<summary><b>More on GitHub</b></summary>
 
 <br/>
 
-- [All repositories](https://github.com/Jyotisaini-2001?tab=repositories)
-- [Contributions](https://github.com/Jyotisaini-2001)
 - [Starred repositories](https://github.com/Jyotisaini-2001?tab=stars)
 - [Achievements](https://github.com/Jyotisaini-2001?tab=achievements)
 
