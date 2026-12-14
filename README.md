@@ -26,34 +26,50 @@
 
 ## About Me
 
-I’m Jyoti, a software engineer in Bangalore, India. I build production software and AI tools that help people make sense of complex information.
+I’m Jyoti, a software engineer in Bangalore. I build AI tools and production software that help people make sense of complex information.
 
-<p align="center">
-  <img src="assets/about-me.webp" width="480" alt="Illustration of a woman at a laptop, with floating pages and a search icon." />
-</p>
+**Ask me a question**
 
-<details open>
-<summary><b>What I’m building</b></summary>
+<details>
+<summary><b>What are you building right now?</b></summary>
 
-At **Adapts.ai**, I build tools that help engineers understand their codebases. I’m also building **Cairn**, a Slack-native tool that helps teams revisit past decisions.
+At **Adapts.ai**, I build tools that help engineers understand their codebases. I’m also building **Cairn**, which helps teams revisit decisions made in Slack.
 
 [Explore my projects](#featured-projects)
 
 </details>
 
 <details>
-<summary><b>What I’m exploring</b></summary>
+<summary><b>What questions are you exploring?</b></summary>
 
-How can an AI system find the right context, remember what matters, and show where its answer came from? I’m exploring that through agent memory, retrieval, and evaluation.
+How can an assistant find the right information, remember what changed, and show where its answer came from? I’m exploring those questions through agent memory, retrieval, and evaluation.
 
 </details>
 
 <details>
-<summary><b>My engineering background</b></summary>
+<summary><b>What’s your engineering background?</b></summary>
 
 I’ve spent **2.5+ years** building production applications across backend, full-stack, and cloud engineering. I hold a B.Tech in Information Technology with a **9.11/10 CGPA**.
 
 [See my experience](#professional-experience)
+
+</details>
+
+**Try a quick decision challenge**
+
+A team moved a release from Tuesday to Thursday in Slack. A week later, a teammate asks when it ships. Which answer would you give? Open a choice to see my take.
+
+<details>
+<summary>“Thursday.”</summary>
+
+That answers the immediate question. I’d also give the teammate a way to check where the date came from, especially if they remember hearing Tuesday.
+
+</details>
+
+<details>
+<summary>“Thursday. It moved from Tuesday in this Slack discussion.”</summary>
+
+That’s the answer I’d choose. It gives the current date, explains the change, and points back to the source. That’s the kind of problem I’m building [Cairn](#featured-projects) to help with.
 
 </details>
 
@@ -277,11 +293,7 @@ flowchart LR
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jyotisaini-2001/Jyotisaini-2001/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jyotisaini-2001/Jyotisaini-2001/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Jyotisaini-2001/Jyotisaini-2001/output/github-contribution-grid-snake.svg"/>
-</picture>
+![Animated snake moving through my GitHub contribution grid](https://raw.githubusercontent.com/Jyotisaini-2001/Jyotisaini-2001/output/github-contribution-grid-snake.svg)
 
 </div>
 
