@@ -208,6 +208,34 @@ flowchart LR
 
 ## GitHub Analytics
 
+### Popular Repositories
+
+| Repository | Language |
+| :--- | :--- |
+| [Jyotisaini-2001](https://github.com/Jyotisaini-2001/Jyotisaini-2001) | — |
+| [MyPortfolio.github.io](https://github.com/Jyotisaini-2001/MyPortfolio.github.io) | HTML |
+| [CovidQuiz.github.io](https://github.com/Jyotisaini-2001/CovidQuiz.github.io) | JavaScript |
+| [Web-Verse](https://github.com/Jyotisaini-2001/Web-Verse) | HTML |
+| [Jyoti-Saini_Portfolio](https://github.com/Jyotisaini-2001/Jyoti-Saini_Portfolio) | HTML |
+
+[Browse all public repositories](https://github.com/Jyotisaini-2001?tab=repositories)
+
+### Contribution Calendar
+
+[![GitHub contribution calendar for the last year](https://ghchart.rshah.org/6366F1/Jyotisaini-2001)](https://github.com/Jyotisaini-2001?tab=overview)
+
+### Contribution Activity
+
+[View the full activity timeline on my GitHub profile](https://github.com/Jyotisaini-2001?tab=overview)
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jyotisaini-2001&bg_color=0D1117&color=818CF8&line=6366F1&point=A5B4FC&area=true&area_color=4338CA&hide_border=true&custom_title=Engineering%20Activity" alt="Contribution activity graph"/>
+
+</div>
+
+### GitHub Stats
+
 <div align="center">
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Jyotisaini-2001&show_icons=true&hide_border=true&theme=transparent&title_color=818CF8&icon_color=6366F1&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
@@ -215,16 +243,6 @@ flowchart LR
 <img width="49%" src="https://streak-stats.demolab.com?user=Jyotisaini-2001&theme=transparent&hide_border=true&ring=6366F1&fire=818CF8&currStreakLabel=818CF8" alt="Contribution streak"/>
 
 <img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jyotisaini-2001&layout=donut&hide_border=true&theme=transparent&title_color=818CF8&langs_count=8" alt="Language statistics"/>
-
-</div>
-
-### Contribution Activity
-
-[View my GitHub profile overview](https://github.com/Jyotisaini-2001?tab=overview) · [Browse my public repositories](https://github.com/Jyotisaini-2001?tab=repositories)
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jyotisaini-2001&bg_color=0D1117&color=818CF8&line=6366F1&point=A5B4FC&area=true&area_color=4338CA&hide_border=true&custom_title=Engineering%20Activity" alt="Contribution activity graph"/>
 
 </div>
 
