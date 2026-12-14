@@ -26,52 +26,15 @@
 
 ## About Me
 
-I’m Jyoti, a software engineer in Bangalore. I build AI tools and production software that help people make sense of complex information.
+I’m a software engineer based in Bangalore, India, with a background in information technology. My work spans backend engineering, full-stack development, and applied AI.
 
-**Ask me a question**
+I enjoy breaking down complex problems and building software that feels straightforward to use. I’m especially interested in how people find, understand, and verify information, and in making AI tools reliable enough for everyday work.
 
-<details>
-<summary><b>What are you building right now?</b></summary>
+<div align="center">
 
-At **Adapts.ai**, I build tools that help engineers understand their codebases. I’m also building **Cairn**, which helps teams revisit decisions made in Slack.
+[![Visit my portfolio. Animated scene of a woman coding by a window at night.](assets/about-me.gif)](https://jyoti-saini.com/)
 
-[Explore my projects](#featured-projects)
-
-</details>
-
-<details>
-<summary><b>What questions are you exploring?</b></summary>
-
-How can an assistant find the right information, remember what changed, and show where its answer came from? I’m exploring those questions through agent memory, retrieval, and evaluation.
-
-</details>
-
-<details>
-<summary><b>What’s your engineering background?</b></summary>
-
-I’ve spent **2.5+ years** building production applications across backend, full-stack, and cloud engineering. I hold a B.Tech in Information Technology with a **9.11/10 CGPA**.
-
-[See my experience](#professional-experience)
-
-</details>
-
-**Try a quick decision challenge**
-
-A team moved a release from Tuesday to Thursday in Slack. A week later, a teammate asks when it ships. Which answer would you give? Open a choice to see my take.
-
-<details>
-<summary>“Thursday.”</summary>
-
-That answers the immediate question. I’d also give the teammate a way to check where the date came from, especially if they remember hearing Tuesday.
-
-</details>
-
-<details>
-<summary>“Thursday. It moved from Tuesday in this Slack discussion.”</summary>
-
-That’s the answer I’d choose. It gives the current date, explains the change, and points back to the source. That’s the kind of problem I’m building [Cairn](#featured-projects) to help with.
-
-</details>
+</div>
 
 ---
 
@@ -81,12 +44,7 @@ That’s the answer I’d choose. It gives the current date, explains the change
 
 `April 2026 – Present` · `Remote`
 
-I build AI tools that help engineering teams understand complex codebases.
-
-- Develop features that analyze repositories and generate technical documentation.
-- Build tools that help engineers find the information they need in their codebase.
-
-**Stack** · Python, FastAPI, TypeScript, AWS
+I build AI-powered software that helps engineering teams understand complex codebases, generate technical documentation, and find the information they need.
 
 ---
 
@@ -94,33 +52,7 @@ I build AI tools that help engineering teams understand complex codebases.
 
 `January 2025 – April 2026` · `Bangalore, India`
 
-Built enterprise applications spanning geospatial intelligence, semiconductor monitoring, and real-time telemetry.
-
-<details open>
-<summary><b>ARISE — Enterprise Geospatial Platform</b></summary>
-
-<br/>
-
-- Developed a geospatial platform managing **19,000+ hectares across 10+ countries**.
-- Built interactive maps, administrative dashboards, filtering, and spatial data visualization.
-- Worked on database workflows and cloud storage integration.
-- Contributed to Firebase-to-Azure migration.
-
-</details>
-
-<details>
-<summary><b>Galileo — Semiconductor Monitoring</b></summary>
-
-<br/>
-
-- Developed real-time telemetry and live video-streaming interfaces.
-- Improved data-fetching and rendering efficiency by up to **80%**.
-- Worked on streaming reliability and reconnection mechanisms.
-- Contributed to hyperspectral data visualization.
-
-</details>
-
-**Stack:** React, TypeScript, Angular, Google Maps API, Firebase, Azure, PostgreSQL, MongoDB.
+I built enterprise web applications for geospatial visualization and semiconductor monitoring. My work covered interactive maps, dashboards, real-time data, and live video.
 
 ---
 
