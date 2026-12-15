@@ -192,20 +192,6 @@ flowchart LR
 
 ---
 
-## Currently Exploring
-
-| AI Engineering | Software Engineering |
-|:---|:---|
-| Long-term agent memory | Distributed processing |
-| Context engineering | Event-driven architecture |
-| Knowledge lifecycle management | Scalable backend systems |
-| Hybrid retrieval and reranking | Cloud infrastructure |
-| Agent evaluation and guardrails | System observability |
-| Reusable agent skills | Developer experience |
-| Token and inference optimization | Repository intelligence |
-
----
-
 ## GitHub Analytics
 
 ### Contribution Calendar
