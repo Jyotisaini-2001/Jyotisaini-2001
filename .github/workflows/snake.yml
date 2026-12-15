@@ -1,0 +1,62 @@
+name: Generate Contribution Snake
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.gif
+
+      - name: Add dark mode to the main SVG
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          main_svg = Path("dist/github-contribution-grid-snake.svg")
+          dark_svg = Path("dist/github-contribution-grid-snake-dark.svg")
+          main = main_svg.read_text(encoding="utf-8")
+          dark = dark_svg.read_text(encoding="utf-8")
+          palette = re.search(r":root\s*\{[^{}]*\}", dark)
+          if not palette or "</style>" not in main:
+              raise SystemExit("The generated snake SVGs are missing their palette styles.")
+
+          # Both themes use the same contribution grid and animation.
+          theme = f"@media (prefers-color-scheme: dark) {{{palette.group()}}}"
+          main_svg.write_text(main.replace("</style>", theme + "</style>", 1), encoding="utf-8")
+          PY
+
+      - name: Publish contribution animation
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
