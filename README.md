@@ -194,25 +194,6 @@ flowchart LR
 
 ## GitHub Analytics
 
-### Contribution Calendar
-
-<div align="center">
-
-[![GitHub contribution calendar for the last year](https://ghchart.rshah.org/6366F1/Jyotisaini-2001)](https://github.com/Jyotisaini-2001?tab=overview)
-
-**View a year on GitHub**
-
-[2026](https://github.com/Jyotisaini-2001?tab=overview&from=2026-12-01&to=2026-12-31) ·
-[2025](https://github.com/Jyotisaini-2001?tab=overview&from=2025-12-01&to=2025-12-31) ·
-[2024](https://github.com/Jyotisaini-2001?tab=overview&from=2024-12-01&to=2024-12-31) ·
-[2023](https://github.com/Jyotisaini-2001?tab=overview&from=2023-12-01&to=2023-12-31) ·
-[2022](https://github.com/Jyotisaini-2001?tab=overview&from=2022-12-01&to=2022-12-31) ·
-[2021](https://github.com/Jyotisaini-2001?tab=overview&from=2021-12-01&to=2021-12-31)
-
-</div>
-
----
-
 ### Contribution Activity
 
 [View the full activity timeline on my GitHub profile](https://github.com/Jyotisaini-2001?tab=overview)
