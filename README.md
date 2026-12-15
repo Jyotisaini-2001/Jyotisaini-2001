@@ -228,7 +228,37 @@ flowchart LR
 
 <!-- REPOSITORY_TRAFFIC_START -->
 
-Repository traffic analytics will appear here after the first successful automated update.
+#### Public Repository Traffic — Last 14 Days
+
+![Repository views](https://img.shields.io/badge/Repository_Views-16-6366F1?style=flat-square)
+![Repository clones](https://img.shields.io/badge/Repository_Clones-123-4338CA?style=flat-square)
+![Current stars](https://img.shields.io/badge/Current_Stars-1-818CF8?style=flat-square)
+![Repositories tracked](https://img.shields.io/badge/Repositories_Tracked-4-2563EB?style=flat-square)
+
+Top 15 repositories by views. Badges cover all repositories with available traffic.
+
+| Repository | Views | Unique Visitors | Clones | Current Stars |
+|:---|---:|---:|---:|---:|
+| [cairn](https://github.com/Jyotisaini-2001/cairn) | 16 | 4 | 15 | 1 |
+| [ATLAS](https://github.com/Jyotisaini-2001/ATLAS) | 0 | 0 | 96 | 0 |
+| [decision-duplicates](https://github.com/Jyotisaini-2001/decision-duplicates) | 0 | 0 | 4 | 0 |
+| [ProcureAI](https://github.com/Jyotisaini-2001/ProcureAI) | 0 | 0 | 8 | 0 |
+
+<details>
+<summary><b>Historical Traffic</b></summary>
+
+| Metric | Recorded Total |
+|:---|---:|
+| Repository views | 16 |
+| Repository clones | 123 |
+
+Totals cover collected dates for currently eligible repositories.
+
+</details>
+
+<sub>Traffic unavailable for 55 eligible repositories.</sub>
+
+<sub>Last updated on 15 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
 
 <!-- REPOSITORY_TRAFFIC_END -->
 
