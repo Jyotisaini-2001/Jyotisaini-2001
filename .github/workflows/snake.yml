@@ -33,11 +33,12 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             dist/github-contribution-grid-snake.gif
 
-      - name: Add dark mode to the main SVG
+      - name: Prepare snake files for publishing
         run: |
           python3 - <<'PY'
           import re
           from pathlib import Path
+          from shutil import copyfile
 
           main_svg = Path("dist/github-contribution-grid-snake.svg")
           dark_svg = Path("dist/github-contribution-grid-snake-dark.svg")
@@ -49,14 +50,22 @@ jobs:
 
           # Both themes use the same contribution grid and animation.
           theme = f"@media (prefers-color-scheme: dark) {{{palette.group()}}}"
-          main_svg.write_text(main.replace("</style>", theme + "</style>", 1), encoding="utf-8")
+          # The Docker action can leave dist files owned by a different user.
+          publish = Path("publish")
+          publish.mkdir()
+          (publish / main_svg.name).write_text(
+              main.replace("</style>", theme + "</style>", 1), encoding="utf-8"
+          )
+          copyfile(dark_svg, publish / dark_svg.name)
+          gif = Path("dist/github-contribution-grid-snake.gif")
+          copyfile(gif, publish / gif.name)
           PY
 
       - name: Publish contribution animation
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: publish
           keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
