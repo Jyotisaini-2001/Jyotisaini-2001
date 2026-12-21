@@ -76,6 +76,10 @@
       "2026-12-18": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-19": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "name": "ProcureAI",
@@ -153,6 +157,10 @@
         "uniques": 0
       },
       "2026-12-18": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-19": {
         "count": 0,
         "uniques": 0
       }
@@ -235,6 +243,10 @@
       "2026-12-18": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-19": {
+        "count": 1,
+        "uniques": 1
       }
     },
     "name": "cairn",
@@ -314,6 +326,10 @@
       "2026-12-18": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-19": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -394,6 +410,10 @@
       "2026-12-18": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-19": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "name": "decision-duplicates",
@@ -471,6 +491,10 @@
         "uniques": 0
       },
       "2026-12-18": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-19": {
         "count": 0,
         "uniques": 0
       }
@@ -553,6 +577,14 @@
       "2026-12-18": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-19": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-20": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "name": "ATLAS",
@@ -630,6 +662,14 @@
         "uniques": 1
       },
       "2026-12-18": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-19": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-20": {
         "count": 0,
         "uniques": 0
       }
