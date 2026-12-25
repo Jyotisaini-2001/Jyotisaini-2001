@@ -230,7 +230,7 @@ flowchart LR
 
 #### Public Repository Traffic — Last 14 Days
 
-![Repository views](https://img.shields.io/badge/Repository_Views-27-6366F1?style=flat-square)
+![Repository views](https://img.shields.io/badge/Repository_Views-22-6366F1?style=flat-square)
 ![Repository clones](https://img.shields.io/badge/Repository_Clones-78-4338CA?style=flat-square)
 ![Current stars](https://img.shields.io/badge/Current_Stars-1-818CF8?style=flat-square)
 ![Repositories tracked](https://img.shields.io/badge/Repositories_Tracked-4-2563EB?style=flat-square)
@@ -239,10 +239,10 @@ Top 15 repositories by views. Badges cover all repositories with available traff
 
 | Repository | Views | Unique Visitors | Clones | Current Stars |
 |:---|---:|---:|---:|---:|
-| [cairn](https://github.com/Jyotisaini-2001/cairn) | 25 | 6 | 48 | 1 |
+| [cairn](https://github.com/Jyotisaini-2001/cairn) | 20 | 5 | 50 | 1 |
 | [ATLAS](https://github.com/Jyotisaini-2001/ATLAS) | 1 | 1 | 15 | 0 |
 | [decision-duplicates](https://github.com/Jyotisaini-2001/decision-duplicates) | 1 | 1 | 5 | 0 |
-| [ProcureAI](https://github.com/Jyotisaini-2001/ProcureAI) | 0 | 0 | 10 | 0 |
+| [ProcureAI](https://github.com/Jyotisaini-2001/ProcureAI) | 0 | 0 | 8 | 0 |
 
 <details>
 <summary><b>Historical Traffic</b></summary>
@@ -250,7 +250,7 @@ Top 15 repositories by views. Badges cover all repositories with available traff
 | Metric | Recorded Total |
 |:---|---:|
 | Repository views | 29 |
-| Repository clones | 186 |
+| Repository clones | 188 |
 
 Totals cover collected dates for currently eligible repositories.
 
@@ -258,7 +258,7 @@ Totals cover collected dates for currently eligible repositories.
 
 <sub>Traffic unavailable for 55 eligible repositories.</sub>
 
-<sub>Last updated on 24 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
+<sub>Last updated on 25 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
 
 <!-- REPOSITORY_TRAFFIC_END -->
 
