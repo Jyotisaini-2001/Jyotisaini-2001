@@ -506,6 +506,14 @@
       "2026-12-22": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-24": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "name": "decision-duplicates",
@@ -599,6 +607,14 @@
         "uniques": 0
       },
       "2026-12-22": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-24": {
         "count": 0,
         "uniques": 0
       }
@@ -701,6 +717,14 @@
       "2026-12-23": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-24": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-25": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "name": "ATLAS",
@@ -798,6 +822,14 @@
         "uniques": 0
       },
       "2026-12-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-24": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-25": {
         "count": 0,
         "uniques": 0
       }
