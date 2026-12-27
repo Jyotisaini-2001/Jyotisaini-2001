@@ -239,9 +239,9 @@ Top 15 repositories by views. Badges cover all repositories with available traff
 
 | Repository | Views | Unique Visitors | Clones | Current Stars |
 |:---|---:|---:|---:|---:|
-| [cairn](https://github.com/Jyotisaini-2001/cairn) | 20 | 5 | 50 | 1 |
+| [cairn](https://github.com/Jyotisaini-2001/cairn) | 20 | 5 | 49 | 1 |
 | [ATLAS](https://github.com/Jyotisaini-2001/ATLAS) | 1 | 1 | 9 | 0 |
-| [decision-duplicates](https://github.com/Jyotisaini-2001/decision-duplicates) | 1 | 1 | 5 | 0 |
+| [decision-duplicates](https://github.com/Jyotisaini-2001/decision-duplicates) | 1 | 1 | 6 | 0 |
 | [ProcureAI](https://github.com/Jyotisaini-2001/ProcureAI) | 0 | 0 | 8 | 0 |
 
 <details>
@@ -250,7 +250,7 @@ Top 15 repositories by views. Badges cover all repositories with available traff
 | Metric | Recorded Total |
 |:---|---:|
 | Repository views | 29 |
-| Repository clones | 188 |
+| Repository clones | 190 |
 
 Totals cover collected dates for currently eligible repositories.
 
@@ -258,7 +258,7 @@ Totals cover collected dates for currently eligible repositories.
 
 <sub>Traffic unavailable for 55 eligible repositories.</sub>
 
-<sub>Last updated on 26 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
+<sub>Last updated on 27 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
 
 <!-- REPOSITORY_TRAFFIC_END -->
 
