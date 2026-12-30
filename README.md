@@ -231,7 +231,7 @@ flowchart LR
 #### Public Repository Traffic — Last 14 Days
 
 ![Repository views](https://img.shields.io/badge/Repository_Views-18-6366F1?style=flat-square)
-![Repository clones](https://img.shields.io/badge/Repository_Clones-60-4338CA?style=flat-square)
+![Repository clones](https://img.shields.io/badge/Repository_Clones-45-4338CA?style=flat-square)
 ![Current stars](https://img.shields.io/badge/Current_Stars-1-818CF8?style=flat-square)
 ![Repositories tracked](https://img.shields.io/badge/Repositories_Tracked-4-2563EB?style=flat-square)
 
@@ -239,18 +239,18 @@ Top 15 repositories by views. Badges cover all repositories with available traff
 
 | Repository | Views | Unique Visitors | Clones | Current Stars |
 |:---|---:|---:|---:|---:|
-| [cairn](https://github.com/Jyotisaini-2001/cairn) | 15 | 6 | 38 | 1 |
+| [cairn](https://github.com/Jyotisaini-2001/cairn) | 16 | 4 | 24 | 1 |
 | [ATLAS](https://github.com/Jyotisaini-2001/ATLAS) | 2 | 2 | 10 | 0 |
-| [decision-duplicates](https://github.com/Jyotisaini-2001/decision-duplicates) | 1 | 1 | 6 | 0 |
-| [ProcureAI](https://github.com/Jyotisaini-2001/ProcureAI) | 0 | 0 | 6 | 0 |
+| [decision-duplicates](https://github.com/Jyotisaini-2001/decision-duplicates) | 0 | 0 | 7 | 0 |
+| [ProcureAI](https://github.com/Jyotisaini-2001/ProcureAI) | 0 | 0 | 4 | 0 |
 
 <details>
 <summary><b>Historical Traffic</b></summary>
 
 | Metric | Recorded Total |
 |:---|---:|
-| Repository views | 38 |
-| Repository clones | 193 |
+| Repository views | 41 |
+| Repository clones | 196 |
 
 Totals cover collected dates for currently eligible repositories.
 
@@ -258,7 +258,7 @@ Totals cover collected dates for currently eligible repositories.
 
 <sub>Traffic unavailable for 55 eligible repositories.</sub>
 
-<sub>Last updated on 29 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
+<sub>Last updated on 30 December 2026 (UTC). Data comes from the GitHub Traffic API. Unique visitors are GitHub’s 14-day counts per repository.</sub>
 
 <!-- REPOSITORY_TRAFFIC_END -->
 
